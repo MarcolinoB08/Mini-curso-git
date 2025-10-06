@@ -1,0 +1,9 @@
+- git clone- copia projeto na maquina
+- git status- lista de alterações 
+- git add- adiciona arquivo 
+- git commit - m - salva
+- git log- historico 
+-  git push origin main
+- - branch feature/lista-de-comandos
+- git checkout  feature 
+- 
